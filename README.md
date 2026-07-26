@@ -15,4 +15,9 @@
 ## Featured Projects
 -  EventHive
 -  ChatHive (Coming Soon)
+
+##  Connect with Me
+
+- Email: rajvardhanr2005@gmail.com
+- GitHub: https://github.com/rajvardhan950
   
